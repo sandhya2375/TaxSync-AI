@@ -1,0 +1,10 @@
+* { box-sizing: border-box; }
+html, body {
+    margin: 0;
+    padding: 0;
+    width: 100%;
+    background: #ffffff;
+    color: #0b192c;
+    font-family: 'Inter', system-ui, sans-serif;
+    scroll-behavior: smooth;
+}

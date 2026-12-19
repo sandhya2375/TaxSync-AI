@@ -1,0 +1,18 @@
+{
+  "manifest_version": 3,
+  "name": "TaxSync AI - B2B GST & Invoice Reconciliation",
+  "version": "1.0.0",
+  "description": "Full-Stack B2B GST & Invoice Reconciliation Chrome Extension for CAs & MSMEs",
+  "permissions": ["storage", "activeTab"],
+  "host_permissions": ["https://*.gst.gov.in/*"],
+  "icons": {
+    "16": "logo.png",
+    "48": "logo.png",
+    "128": "logo.png"
+  },
+  "action": {
+    "default_popup": "index.html",
+    "default_title": "Open TaxSync AI",
+    "default_icon": "logo.png"
+  }
+}
